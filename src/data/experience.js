@@ -1,5 +1,14 @@
 // Configuration-driven timeline. Update as real roles/internships are added.
 export const experience = [
+   {
+    type: 'Project',
+    organization: 'Music Player (Independent)',
+    role: 'Backend  Developer',
+    date: '2026 — Present',
+    description: 'Designing and building a music player platform end-to-end: Spring Boot backend, and a Docker-based code execution service.',
+    technologies: ['Java', 'Spring Boot', 'PostgreSQL',  'Docker'],
+    achievements: ['Designed the full backend architecture', "Implemented all search and playlist features with Spring Data JPA"],
+  },
   {
     type: 'Project',
     organization: 'DevLearn (Independent)',

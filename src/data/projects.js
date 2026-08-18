@@ -30,7 +30,7 @@ export const projects = [
     security: 'Passwords hashed with BCrypt, short-lived access tokens paired with rotating refresh tokens, and role-based authorization on admin-only endpoints.',
     challenges: 'Keeping playlist ordering consistent under concurrent edits, and avoiding N+1 queries when loading playlists with track metadata.',
     challengeSolutions: 'Used explicit ordering columns on the join table and JPA entity graphs / fetch joins to load playlist data in a single query.',
-    github: 'https://github.com/ankitkumar/sonicstream',
+    github: 'https://github.com/Ankitkumar8542/app',
     demo: '',
     image: null,
   },
