@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ankit Kumar | Java Backend Developer & Full-Stack Developer</title>
+    <meta name="description" content="Ankit Kumar builds secure, scalable, production-ready backend systems with Java, Spring Boot and React. Explore projects, skills and case studies." />
+    <meta name="theme-color" content="#0a0e13" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ankit Kumar | Java Backend Developer & Full-Stack Developer" />
+    <meta property="og:description" content="Java Backend Developer building scalable and production-ready applications with Spring Boot and React." />
+    <meta property="og:image" content="/og-image.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ankit Kumar | Java Backend Developer" />
+    <meta name="twitter:description" content="Java Backend Developer building scalable and production-ready applications with Spring Boot and React." />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var theme = stored || 'dark';
+          if (theme === 'system') {
+            theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          }
+          document.documentElement.classList.remove('dark', 'light');
+          document.documentElement.classList.add(theme);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
